@@ -22,14 +22,14 @@ repository               : "jvicunac/jvicunac.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "jerson-vicuna.png"
   name             : "Jerson Vicuña Canevaro"
   pronouns         : # example: "she/her"  
   bio              : "Research Assistant in Structural and Earthquake Engineering"
   location         : "Lima, Peru"
   employer         : "CISMID–UNI"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "jvicunac@uni.edu.pe" 
 
   # Academic websites
   academia         : # URL
